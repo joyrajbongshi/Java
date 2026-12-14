@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Array/Array.iml" filepath="$PROJECT_DIR$/Array/Array.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Basic/Basic.iml" filepath="$PROJECT_DIR$/Basic/Basic.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Collection/Collection.iml" filepath="$PROJECT_DIR$/Collection/Collection.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Date  Time API/Date  Time API.iml" filepath="$PROJECT_DIR$/Date  Time API/Date  Time API.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Generics/Generics.iml" filepath="$PROJECT_DIR$/Generics/Generics.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Interface/Interface.iml" filepath="$PROJECT_DIR$/Interface/Interface.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/Java Code.iml" filepath="$PROJECT_DIR$/.idea/Java Code.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Lambda Expression/Lambda Expression.iml" filepath="$PROJECT_DIR$/Lambda Expression/Lambda Expression.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Multithreading/Multithreading.iml" filepath="$PROJECT_DIR$/Multithreading/Multithreading.iml" />
+      <module fileurl="file://$PROJECT_DIR$/OOP/OOP.iml" filepath="$PROJECT_DIR$/OOP/OOP.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Practice/Practice.iml" filepath="$PROJECT_DIR$/Practice/Practice.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Section-10/Section-10.iml" filepath="$PROJECT_DIR$/Section-10/Section-10.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Section-13/Section-13.iml" filepath="$PROJECT_DIR$/Section-13/Section-13.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Section-14/Section-14.iml" filepath="$PROJECT_DIR$/Section-14/Section-14.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Section-16/Section-16.iml" filepath="$PROJECT_DIR$/Section-16/Section-16.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Section-3/Section-3.iml" filepath="$PROJECT_DIR$/Section-3/Section-3.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Section-4/Section-4.iml" filepath="$PROJECT_DIR$/Section-4/Section-4.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Section-9/Section-9.iml" filepath="$PROJECT_DIR$/Section-9/Section-9.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Stream API/Stream API.iml" filepath="$PROJECT_DIR$/Stream API/Stream API.iml" />
+    </modules>
+  </component>
+</project>
